@@ -1,0 +1,12 @@
+Chez la plupart des hébergeurs, vous n'avez RIEN À FAIRE : le SSI est déjà activé.
+
+Sinon, ou pour l'activer en local, il vous faut
+
+- vérifier que le module mod_include est actif
+
+- éventuellement, ajouter ça dans un .htaccess à la racine :
+
+    Options +Includes  
+    AddType text/html .shtml  
+    AddOutputFilter INCLUDES .shtml  
+    AddHandler server-parsed .html  
