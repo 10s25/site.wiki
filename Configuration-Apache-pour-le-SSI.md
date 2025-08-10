@@ -1,4 +1,4 @@
-Chez la plupart des hébergeurs, vous n'avez RIEN À FAIRE : le SSI est déjà activé.
+Chez la plupart des hébergeurs, vous n'avez RIEN À FAIRE : le SSI (Server-Side Includes) est déjà activé.
 
 Sinon, ou pour l'activer en local, il vous faut
 
