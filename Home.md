@@ -25,9 +25,6 @@ et/ou être géré par un CMS ou un script idoine, la page visuels se trouve dan
 
 La personnalisation se fait avec SSI (Server-Side Include). Ça fonctionne sans rien installer de plus chez la plupart des hébergeurs.
 
-La CSS /global/global.css a vocation a contenir tout ce qui doit être identique sur toutes les pages.
-Tout ce qui se trouve dans /local PEUT charger une seconde CSS (ce n'est pas obligatoire !).
-
 Carte interactive : https://umap.openstreetmap.fr/fr/map/indignons-nous_1261654
 
 Maquette Figma (indicative, car nécessité d'aller vite sur le contenu, quitte à améliorer le contenant ultérieurement): https://www.figma.com/design/Brb5gbV7ExTRWbjLLbg6kR/Site-Indignons-nous?node-id=1-2&t=EpvLpPLxupvC2Z16-0
