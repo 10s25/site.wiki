@@ -6,7 +6,7 @@ Sinon, ou pour l'activer en local, il vous faut
 
 - éventuellement, ajouter ça dans un .htaccess à la racine :
 
-```
+```ApacheConf
 Options +Includes
 AddType text/html .shtml
 AddOutputFilter INCLUDES .shtml
