@@ -1,3 +1,5 @@
+# Apache
+
 Chez la plupart des hébergeurs, vous n'avez RIEN À FAIRE : le SSI (Server-Side Includes) est déjà activé.
 
 Sinon, ou pour l'activer en local, il vous faut
@@ -12,3 +14,6 @@ AddType text/html .shtml
 AddOutputFilter INCLUDES .shtml
 AddHandler server-parsed .html
 ```
+
+# Nginx
+(à venir)
