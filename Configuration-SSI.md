@@ -14,6 +14,14 @@ AddType text/html .shtml
 AddOutputFilter INCLUDES .shtml
 AddHandler server-parsed .html
 ```
+- si votre Apache local est plus récent que celui de votre hébergement, vous pouvez aussi avoir besoin de rajouter ceci dans 
+un fichier /local/ssi/.htaccess :
+
+ 
+```ApacheConf
+SSILegacyExprParser on 
+```
+
 
 # Nginx
 (à venir)
