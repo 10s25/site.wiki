@@ -1,6 +1,6 @@
 # Rejoignez la _**manif numérique**_ du 10 septembre !
 
-Pour celà, vous pouvez choisir de :
+Pour celà, vous pouvez choisir :
 
 ## La mise à jour automatique
 (à venir)
