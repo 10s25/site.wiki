@@ -10,6 +10,6 @@ Pour proposer une mise à jour des données de la carte, faite un fork du code d
 
 Pour modifiez également les pages du site, exécutez le script /src/update_groups.php, puis faites une PR du fichier /global/ssi/groupes.shtml.
 
-Ces procédures pourront être simplifiées ultérieurement, par exemple pour utiliser des framacalcs et récupérer automatiquement leur contenu ici, ou pour déclencher une exécution automatique du script php à chaque modification des fichiers de données. 
+Ces procédures pourront être simplifiées ultérieurement, par exemple pour utiliser des [framacalc](https://docs.framasoft.org/fr/ethercalc/fonctionnalites.html)s et récupérer automatiquement leur contenu ici, ou pour déclencher une exécution automatique du script php à chaque modification des fichiers de données. 
 
 
