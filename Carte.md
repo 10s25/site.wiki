@@ -12,4 +12,5 @@ Pour modifiez également les pages du site, exécutez le script /src/update_grou
 
 Ces procédures pourront être simplifiées ultérieurement, par exemple pour utiliser des [framacalc](https://docs.framasoft.org/fr/ethercalc/fonctionnalites.html)s et récupérer automatiquement leur contenu ici, ou pour déclencher une exécution automatique du script php à chaque modification des fichiers de données. 
 
+<img width="1413" height="699" alt="Screenshot 2025-08-21 at 06-31-00 On est là !" src="https://github.com/user-attachments/assets/1915437a-9f52-4711-a280-e64bf1313413" />
 
