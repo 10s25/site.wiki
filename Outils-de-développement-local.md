@@ -1,5 +1,9 @@
 **Projet GitHub** : https://github.com/10s25/Config_dev_local
 
+## Documentation
+
+📖 **Site de documentation** : https://10s25.github.io/Config_dev_local/
+
 ## Développement local 
 
 ### Option 1 : Serveur Python (ligne de commande)
