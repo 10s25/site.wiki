@@ -95,8 +95,7 @@ chmod +x dev/docker.sh dev/docker-stop.sh
 - http://localhost:3001 (BrowserSync)
 
 
-
- ### Option 3 : Docker installation manuelle 
+ ### Option 3 : Docker Installation manuelle 
 
 - docker/DockerFile :
 ```
