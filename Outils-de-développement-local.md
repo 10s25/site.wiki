@@ -5,7 +5,42 @@
 📖 **Site de documentation** : https://10s25.github.io/Config_dev_local/
 
 
-### Option 1 : Serveur Python (ligne de commande)
+### Option 1 : Apache local (Linux)
+
+**Installation et configuration :**
+```bash
+# Installation Apache
+sudo apt update
+sudo apt install apache2
+
+# Démarrage du service
+sudo systemctl start apache2
+sudo systemctl enable apache2
+```
+
+**Configuration SSI :**
+Voir la documentation complète : [Configuration SSI](https://github.com/10s25/site/wiki/Configuration-SSI)
+
+➜ http://localhost
+
+### Option 2 : WAMP/MAMP (Windows/macOS)
+
+**Windows - WAMP :**
+- Téléchargez [WampServer](https://www.wampserver.com/)
+- Installez et démarrez tous les services
+- Placez le projet dans le dossier `www`
+
+**macOS - MAMP :**
+- Téléchargez [MAMP](https://www.mamp.info/)
+- Installez et démarrez Apache
+- Placez le projet dans le dossier `htdocs`
+
+**Configuration SSI :**
+Voir la documentation complète : [Configuration SSI](https://github.com/10s25/site/wiki/Configuration-SSI)
+
+➜ http://localhost (WAMP/MAMP)
+
+### Option 3 : Serveur Python (ligne de commande)
 
 **Linux/macOS :**
 ```bash
@@ -75,7 +110,7 @@ cd ~/Bureau/site-main
 - ✅ **Menu de développement** : Génération automatique d'un menu sans conditions SSI
 - ✅ **Réutilisation d'adresse** : Serveur configuré avec SO_REUSEADDR pour éviter les conflits
 
-### Option 2 : Docker (Apache + Live reload)
+### Option 4 : Docker (Apache + Live reload)
 
 **Toutes les plateformes (avec bash installé) :**
 ```bash
@@ -95,7 +130,7 @@ chmod +x dev/docker.sh dev/docker-stop.sh
 - http://localhost:3001 (BrowserSync)
 
 
- ### Option 3 : Docker Installation manuelle 
+ ### Option 5 : Docker Installation manuelle 
 
 - docker/DockerFile :
 ```
@@ -232,11 +267,19 @@ chmod +x dev/prod.sh
 - **Git** (pour cloner le projet)
 - **Bash** (voir instructions Windows ci-dessous)
 
-### Option 1 - Serveur Python
+### Option 1 - Apache local
+- **Apache** installé sur votre système
+- Voir [Configuration SSI](https://github.com/10s25/site/wiki/Configuration-SSI)
+
+### Option 2 - WAMP/MAMP
+- **WAMP** (Windows) ou **MAMP** (macOS) installé
+- Voir [Configuration SSI](https://github.com/10s25/site/wiki/Configuration-SSI)
+
+### Option 3 - Serveur Python
 - **Python 3.x** installé sur votre système
 - **lsof** (généralement préinstallé sur Linux/macOS)
 
-### Option 2 - Docker
+### Options 4 et 5 - Docker
 - **Docker** et **Docker Compose** installés
 
 ## Dépannage
