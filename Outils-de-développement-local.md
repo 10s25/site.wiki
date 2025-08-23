@@ -246,7 +246,7 @@ chmod +x dev/prod.sh
 **Méthode recommandée** : Ouvrir un nouveau terminal
 ```bash
 # Aller dans le dossier du projet
-cd ~/Bureau/site-main1
+cd ~/Bureau/site-main
 
 # Arrêter le serveur proprement
 ./dev/stop.sh
