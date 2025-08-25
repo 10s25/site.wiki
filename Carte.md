@@ -10,6 +10,11 @@ Les personnes chargées de la mise à jour de ces données ont accès à cette i
 
 <img width="1413" height="699" alt="Screenshot 2025-08-21 at 06-31-00 On est là !" src="https://github.com/user-attachments/assets/1915437a-9f52-4711-a280-e64bf1313413" />
 
+Pour l'édition :
+* Il ne doit pas y avoir de lignes vides
+* Pour Régions et Départements : Le classement est par ordre alphabétique du nom
+* Groupes locaux : D'abord l'ordre du département puis l'ordre alphabétique du nom de groupe local
+
 Lorsque ces données sont mises à jour, une action Github permet la [mise à jour de listes de groupes](https://github.com/10s25/site/wiki/Actions-Github#r%C3%A9cup%C3%A9rer-des-framacalcs) stockées dans 
 ```
 /src/data
