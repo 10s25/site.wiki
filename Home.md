@@ -4,7 +4,9 @@ Bienvenue sur le wiki du site partagé du 10 septembre 2025
 <img src="https://indignonsnous.fr/global/img/logo-inbt.svg" alt="Logo Indignons-nous" width="200">
 
 # site
-Site Indignons-nous 
+Sites Indignons-nous, deux versions :
+
+## Site statique, mais personnalisable
 
 html + css, "old school".
 
@@ -13,7 +15,7 @@ Et pas de fontes Google, ni de ressources non libres !
 
 Pour contribuer, faites un fork, puis des pull requests.
 
-Structure du site :
+Structure des sites déployés :
 
 2 fichiers seulement à la racine : 
  * index.html
@@ -23,14 +25,15 @@ et 2 dossiers :
  * global : la partie du site mise à jour automatiquement à partir d'ici.
  * local : toutes les personnalisations. 
 
-À titre d'exemple, et parce que ça pourra changer sur les sites thématiques ou locaux,
-et/ou être géré par un CMS ou un script idoine, la page visuels se trouve dans le dossier /local.
+La personnalisation se fait avec [SSI](https://github.com/10s25/site/wiki/Configuration-SSI) (Server-Side Include). Ça fonctionne sans rien installer de plus chez la plupart des hébergeurs. Il n'y a pas de risque d'injection SSI parce qu'on ne récupère rien depuis l'url.
 
-La personnalisation se fait avec SSI (Server-Side Include). Ça fonctionne sans rien installer de plus chez la plupart des hébergeurs.
+## Version avec CMS
+Voir le [wiki du CMS](https://github.com/10s25/cms/wiki).
+
+
+## Infos 
 
 Carte interactive : https://umap.openstreetmap.fr/fr/map/indignons-nous_1261654
-
-Maquette Figma (indicative, car nécessité d'aller vite sur le contenu, quitte à améliorer le contenant ultérieurement): https://www.figma.com/design/Brb5gbV7ExTRWbjLLbg6kR/Site-Indignons-nous?node-id=1-2&t=EpvLpPLxupvC2Z16-0
 
 Charte graphique fournie initialement par les groupes Telegram :
 ![charte_1](https://github.com/user-attachments/assets/f6bc0a41-7891-4b10-a105-e0147a520b7d)
