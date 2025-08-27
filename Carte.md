@@ -14,6 +14,7 @@ Pour l'édition :
 * Il ne doit pas y avoir de lignes vides
 * Pour Régions et Départements : Le classement est par ordre alphabétique du nom
 * Groupes locaux : D'abord l'ordre du département puis l'ordre alphabétique du nom de groupe local
+* Pour info j'utilise ce site pour la géolocalisation : https://www.coordonnees-gps.fr/conversion-coordonnees-gps
 
 Lorsque ces données sont mises à jour, une action Github permet la [mise à jour de listes de groupes](https://github.com/10s25/site/wiki/Actions-Github#r%C3%A9cup%C3%A9rer-des-framacalcs) stockées dans 
 ```
