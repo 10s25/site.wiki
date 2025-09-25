@@ -4,9 +4,9 @@ Pour celà, vous pouvez choisir :
 
 ## Télécharger et installer la dernière version vous-même
 
-Rien de simple : il vous suffit de copier les fichiers de la racine et les dossiers ```/global``` et ```/local``` sur votre site. 
+Rien de simple : il vous suffit télécharger la [dernière release](https://github.com/10s25/site/releases/download/last/release.zip) et de la copier à la racine de votre site. 
 
-Pour ajouter votre site à la liste, vous pouvez faire une PR depuis votre fork en modifiant le fichier https://github.com/10s25/site/blob/main/global/sites.html
+Pour ajouter votre site à la liste des sites mis à jour automatiquement, vous pouvez faire une PR depuis votre fork en modifiant le fichier https://github.com/10s25/site/blob/main/global/sites.html
 
 Si vous ne savez-pas faire, contactez-nous, et quelqu'un le fera pour vous. 
 
