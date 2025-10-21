@@ -14,5 +14,7 @@
 
 **20 septembre 2025** : remplacement du système originel de recueil de doléances avec un "Framaform" par un formulaire intégré au CMS.
 
+**28 septembre 2025** : mise en place du premier miroir du CMS sur [indignonsnous.be](https://indignonsnous.be/)
+
 **18 novembre 2025** : **détournement** de "indignonsnous.fr", avec la complicité du propriétaire de ce nom de domaine, qui l'a remplacé par un site de communication "officielle" d'une "organisation" opaque et ultra-groupusculaire constituée par le propriétaire de la plupart des groupes Telegram du mouvement et tout au plus 4-5 complices (suppression de la carte, des annonces d'actions, des pages gérées par les groupes locaux et thématiques, des revendications, des doléances, des vidéos, ...). Fort heureusement, notre concept de [manif numérique](https://10s25.fr/global/sites.html) nous avait permis de ne pas mettre tous nos œufs dans le même panier, et tous les autres sites _officiels_ originels ont ainsi été sauvés.
 
