@@ -2,8 +2,8 @@ La mobilisation du 10 septembre 2025 est née d'une colère transversale contre 
 
 **19 juillet** 2025 : Un des premiers tweets massivement relayés vient du compte [@union_populair](https://x.com/union_populair)
  (Front Populaire-LFI, 9k likes, 2,6k reposts). Il lance explicitement l'appel à une "mobilisation nationale" pour grève et manifestation contre Macron."🔴 Mobilisation nationale dans toute la France pour faire grève et manifester contre la politique de Macron le 10 septembre 2025. Un appel a été lancé dans toute la France." 
-[@union_populair](https://x.com/union_populair/status/1946631222718873816)
-Ce post marque un tournant, car il diffuse un visuel appelant à "bloquer le pays" (pas d'école, pas de travail, boycott CB)
+
+Ce post marque un tournant, car il diffuse un visuel appelant à "bloquer le pays" (pas d'école, pas de travail, boycott CB, ...)
 
 _(Source : [IA DE X](https://x.com/i/grok/share/a9lyVJzGr9mg77jkhLke8PHFK))_
 
