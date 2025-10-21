@@ -33,6 +33,10 @@ _(Source : [IA DE X](https://x.com/i/grok/share/a9lyVJzGr9mg77jkhLke8PHFK))_
 
 **28 septembre 2025** : mise en place du premier miroir du CMS sur [indignonsnous.be](https://indignonsnous.be/)
 
+**2 octobre 2025** : [600 000 manifestant-e-s](https://rapportsdeforce.fr/classes-en-lutte/greve-2-octobre-en-attendant-un-nouveau-budget-la-mobilisation-saffaiblit-100225593) dans toute la France.
+
+**10 octobre 2025** : _"Aucune manifestation nationale ou d'ampleur significative à l'appel du mouvement "Bloquons tout" n'a été recensée en France le 10 octobre 2025."_ (Source : [Grok](https://x.com/i/grok/share/hAjzi5XlOoa6nmwZgxbWMsiSJ)). 250 manifestants à Grenoble, des banderoles sur le périphérique à Nantes, ... la mobilisation s'est essoufflée. 
+
 **18 novembre 2025** : **détournement** de "indignonsnous.fr", avec la complicité du propriétaire de ce nom de domaine, qui l'a remplacé par un site de communication "officielle" d'une "organisation" opaque et ultra-groupusculaire constituée par le propriétaire de la plupart des groupes Telegram du mouvement et tout au plus 4-5 complices (suppression de la carte, des annonces d'actions, des pages gérées par les groupes locaux et thématiques, des revendications, des doléances, des vidéos, ...). Fort heureusement, notre concept de [manif numérique](https://10s25.fr/global/sites.html) nous avait permis de ne pas mettre tous nos œufs dans le même panier, et tous les autres sites _officiels_ originels ont ainsi été sauvés.
 
 **21 novembre 2025** : mise en ligne des **revendications** recensées par les Assemblées populaires du mouvement, avec un système de vote très simple et sans inscription.
