@@ -6,9 +6,11 @@
 
 **28 août** 2025 : mise en ligne du **CMS** sur [10s25.ovh](https://10s25.ovh/)
 
-**30 août** 2025 : mise en ligne des actions sur la carte et création de pages "Action".
+**30 août** 2025 : mise en ligne des **actions sur la carte** et création de pages "Action".
 
-**5 septembre** 2025: ajout d'un plan d'accès sur les pages d'annonces d'actions.
+**5 septembre** 2025: ajout d'un **plan d'accès** sur les pages d'annonces d'actions.
+
+**9 septembre** 2025 : 54 919 visites sur nos sites ce jour-là, veille du 10 septembre.
 
 **10 septembre** 2025 : plus de [500 000 personnes](https://10s25.ovh/) organisent au moins [850 actions en France](https://www.20minutes.fr/societe/4172456-20250911-bloquons-tout-10-septembre-quelques-actions-blocages-jeudi-matin), dont **596 rassemblements** et **253 blocages**, selon le ministère de l'intérieur de la France.
 
