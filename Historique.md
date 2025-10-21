@@ -1,5 +1,7 @@
 **28 juillet** 2025 : mise en ligne du **site**.
 
+**30 juillet** 2025 : premier commit ici.
+
 **1er août** 2025 : création d'un groupe Telegram de développeurs.
 
 **28 août** 2025 : mise en ligne du **CMS** sur [10s25.ovh](https://10s25.ovh/)
