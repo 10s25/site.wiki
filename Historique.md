@@ -35,3 +35,12 @@ _(Source : [IA DE X](https://x.com/i/grok/share/a9lyVJzGr9mg77jkhLke8PHFK))_
 
 **18 novembre 2025** : **détournement** de "indignonsnous.fr", avec la complicité du propriétaire de ce nom de domaine, qui l'a remplacé par un site de communication "officielle" d'une "organisation" opaque et ultra-groupusculaire constituée par le propriétaire de la plupart des groupes Telegram du mouvement et tout au plus 4-5 complices (suppression de la carte, des annonces d'actions, des pages gérées par les groupes locaux et thématiques, des revendications, des doléances, des vidéos, ...). Fort heureusement, notre concept de [manif numérique](https://10s25.fr/global/sites.html) nous avait permis de ne pas mettre tous nos œufs dans le même panier, et tous les autres sites _officiels_ originels ont ainsi été sauvés.
 
+**21 novembre 2025** : mise en ligne des **revendications** recensées par les Assemblées populaires du mouvement, avec un système de vote très simple et sans inscription.
+
+<details>
+
+<summary>Voir une copie d'écran</summary>
+
+<img width="1870" height="565" alt="Screenshot 2025-10-21 at 06-18-19 10s25" src="https://github.com/user-attachments/assets/4b46511f-8f71-400f-a775-c5d25897527d" />
+
+</details>
