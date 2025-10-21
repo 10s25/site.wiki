@@ -44,3 +44,5 @@ _(Source : [IA DE X](https://x.com/i/grok/share/a9lyVJzGr9mg77jkhLke8PHFK))_
 <img width="1870" height="565" alt="Screenshot 2025-10-21 at 06-18-19 10s25" src="https://github.com/user-attachments/assets/4b46511f-8f71-400f-a775-c5d25897527d" />
 
 </details>
+
+Voir [en ligne](https://10s25.ovh/cms/revendications/)
