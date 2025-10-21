@@ -1,8 +1,21 @@
+La mobilisation du 10 septembre 2025 est née d'une colère transversale contre les mesures d'austérité annoncées par le gouvernement Bayrou (coupes budgétaires, gel des prestations sociales, destruction du système de santé, ...), la réforme des retraites et plus largement la politique réactionnaire de Macron. Elle émerge principalement sur les réseaux sociaux (X/Twitter, Telegram, TikTok, Instagram) dès le printemps 2025, avant d'être relayée par des collectifs citoyens, des partis de gauche et certains syndicats. Contrairement aux mouvements classiques, elle est d'abord spontanée et horizontale, avec des assemblées citoyennes locales pour l'organiser.
+
+**19 juillet** 2025 : Un des premiers tweets massivement relayés vient du compte [@union_populair](https://x.com/union_populair)
+ (Front Populaire-LFI, 9k likes, 2,6k reposts). Il lance explicitement l'appel à une "mobilisation nationale" pour grève et manifestation contre Macron."🔴 Mobilisation nationale dans toute la France pour faire grève et manifester contre la politique de Macron le 10 septembre 2025. Un appel a été lancé dans toute la France." 
+[@union_populair](https://x.com/union_populair/status/1946631222718873816)
+Ce post marque un tournant, car il diffuse un visuel appelant à "bloquer le pays" (pas d'école, pas de travail, boycott CB)
+
+_(Source : [IA DE X](https://x.com/i/grok/share/a9lyVJzGr9mg77jkhLke8PHFK))_
+
+**21 juillet** 2025 : des comptes X de droite relaient également cet appel.
+
 **28 juillet** 2025 : mise en ligne du **site**.
 
 **30 juillet** 2025 : premier commit ici.
 
 **1er août** 2025 : création d'un groupe Telegram de développeurs.
+
+**mi-août** 2025 : Partout en France et dans quelques  autres pays, des assemblées populaires commencent à se réunir, rassemblant jeunes, gilets jaunes, militant-e-s et citoyen-ne-s contre le macronisme.
 
 **28 août** 2025 : mise en ligne du **CMS** sur [10s25.ovh](https://10s25.ovh/)
 
