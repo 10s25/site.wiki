@@ -212,7 +212,7 @@ Minga
 
 Prise ainsi la main dans le sac, en flagrant délit de mensonge caractérisé, "l'officine" aurait pu, aurait du se remettre en cause toute seule. Il n'en a rien été. 
 
-### Analyse politique
+**Analyse politique**
 
 Le drame, dans les comportements de plus en plus grotesques de "l'officine", et dont nous ne relatons ici qu'une infime partie, c'est l'incroyable banalité du mal, au sens où l'entendait Hannah Arendt. Que ce soit par souci "d'efficacité", par "pragmatisme", ou par stupidité, quelques individus a priori bien intentionnés ont reproduit en 2 mois et demi à peine les comportements caractéristiques du totalitarisme. Jusqu'aux plus grotesques, et dans une indifférence totale pour les conséquences humaines et politiques de leurs méthodes répugnantes. C'est - on l'a vu - ce genre d'individus qui poussent le curseur au delà de la limite mortelle dans les expériences de Milgram.
 
