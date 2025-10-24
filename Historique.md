@@ -59,8 +59,6 @@ Création de groupes "Bloquons tout" sur les RS. Premiers contacts entre leurs i
 
 <summary>Analyse politique d'une dérive totalitaire</summary>
 
-# Analyse politique d'une dérive totalitaire
-
 `"C'est un joli nom camarade, c'est un joli nom, tu sais`
 `Qui marie cerise et grenade aux 100 fleurs du mois de mai`
 
@@ -85,7 +83,7 @@ D'abord, il faut bien réaliser que les dérives totalitaires arrivent doucement
 De La Boétie à Castoriadis, d'Eugène Ionesco à Hannah Arendt, de Léon Abraham à Lucien Sève, et de Van Parijs à Roemer, entre autres, iels sont pourtant nombreux, les auteurs à nous avoir mis en garde.
 
 
-## Premières alertes
+### Premières alertes
 
 Le premier "redflag" qui aurait dû alerter, c'est la centralisation excessive : quand ils ont appris qu'un seul possédait la plupart des groupes sur les réseaux "sociaux", les participants à notre groupe local ont été atterrés-e-s. Un militant FI a même levé les yeux au ciel en disant : "mais c'est n'importe quoi !".
 
@@ -98,7 +96,7 @@ Les dérives initiales de la modération avaient conduit à la discussion puis �
 Puis ce fut la mise en place d'un "bot Telegram" pour le moins problématique, non open-source, techniquement capable de collecter des informations privées sensibles, qui a conduit à l'éviction d'au moins 25% des arrivants. Ce bot a contribué à épuiser des modérateurs, qui passèrent plus de temps à expliquer comment franchir cet obstacle qu'à modérer. Une modératrice finit par rédiger un document d'aide, qui fut publié sur nos sites le 30 août 2025, mais qui ne pouvait suffire à résorber le problème d'accès, et ne résolvait évidemment pas le problème de l'absence de transparence sur le fonctionnement de ce "bot", son code source, son paramétrage, son hébergement, et son usage.
 
 
-## Crescendo
+### Crescendo
 
 Et progressivement, "l'officine" a accaparé de plus en plus de pouvoir, au détriment des groupes locaux, départementaux, et régionaux, et s'est réduite à un noyau microscopique de 4-5 personnes ayant en commun une incompétence effrayante doublée d'égos autocentrés et de comportements humainement infects, aux antipodes des valeurs qui nous avaient rassemblés (injures publiques, diffamations, accaparement des groupes sur les RS, masculinisme toxique, fourberie ...)
 
@@ -115,12 +113,12 @@ Et puis, "l'officine" s'est acharnée contre tout-e-s les militant-e-s dévoué-
 - celles et ceux qui voulurent organiser des rencontres nationales entre nous toustes ? Exclus !
 - celles et ceux qui questionnèrent ces pratiques abjectes d'exclusions massives ? Exclus !
 
-## Le fiasco du 10 octobre
+### Le fiasco du 10 octobre
 
 Complètement déconnectée des travaux des Assemblées populaires locales, "l'officine" lança un appel pour la date du 10 octobre. Cet appel fut globalement un fiasco: trop proche de la manifestation du 2 octobre, il rassembla si peu de monde qu'aucune manifestation nationale ou d'ampleur significative à l'appel du mouvement "Bloquons tout" n'a été recensée en France le 10 octobre 2025.
 
 
-## Le communiqué de "l'officine" à propos de la date du 15/10 et de l'initiative de l'AG de Montpellier
+### Le communiqué de "l'officine" à propos de la date du 15/10 et de l'initiative de l'AG de Montpellier
 
 L'AG de Montpellier avait voté la proposition d'organiser des rencontres nationales, et même de créer une "coordination nationale" afin de mieux nous organiser ensemble. Une majorité rejeta le principe d'une "coordination nationale" ayant des pouvoirs décisionnaires, et adopta le principe de rencontres périodiques en visio. 
 
@@ -137,7 +135,7 @@ Une nouvelle vague d'exclusions s'ensuivit.
 
 </details>
 
-## L'officialisation de la tentative de prise de pouvoir par "l'officine"
+### L'officialisation de la tentative de prise de pouvoir par "l'officine"
 
 Dans la nuit du 18 au 19 novembre 2025, "l'officine" détourna le site "indignonsnous.fr", avec la complicité active de son propriétaire, le remplaça par un site de "communication" verticale sans la carte des actions annoncées, ni les pages gérées par les groupes locaux et thématiques, ni les revendications, ni les doléances collectées, ...), et diffusa largement un communiqué diffamatoire et mensonger encore plus grotesque que le précédent. 
 
@@ -214,7 +212,7 @@ Minga
 
 Prise ainsi la main dans le sac, en flagrant délit de mensonge caractérisé, "l'officine" aurait pu, aurait du se remettre en cause toute seule. Il n'en a rien été. 
 
-## Analyse politique
+### Analyse politique
 
 Le drame, dans les comportements de plus en plus grotesques de "l'officine", et dont nous ne relatons ici qu'une infime partie, c'est l'incroyable banalité du mal, au sens où l'entendait Hannah Arendt. Que ce soit par souci "d'efficacité", par "pragmatisme", ou par stupidité, quelques individus a priori bien intentionnés ont reproduit en 2 mois et demi à peine les comportements caractéristiques du totalitarisme. Jusqu'aux plus grotesques, et dans une indifférence totale pour les conséquences humaines et politiques de leurs méthodes répugnantes. C'est - on l'a vu - ce genre d'individus qui poussent le curseur au delà de la limite mortelle dans les expériences de Milgram.
 
