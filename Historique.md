@@ -222,6 +222,18 @@ La rapidité édifiante de cette dérive totalitaire doit interroger quiconque l
 
 On ne doit plus, on ne peut plus, quels que soient les prétextes invoqués, accepter le centralisme, le hiérarchisme, et les comportements autoritaristes contraires à nos valeurs censées être communes. 
 
+Et quant aux despotes insignifiants de "l'officine", on leur dédicace ce chant de Gilles Servat : 
+
+`Vous êtes les alliés de ceux qui vous détruisent`
+
+`Tissez votre linceul, soyez vos fossoyeurs`
+
+`Nul n’a le monopole des luttes entreprises`
+
+`Si elles meurent ici elles renaissent ailleurs `
+
+(Gilles SERVAT - https://youtu.be/6PHM5mAUQz0?si=aNfP7ntB2GFlNSqm)
+
 
 ***
 
