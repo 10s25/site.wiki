@@ -73,7 +73,7 @@ Création de groupes "Bloquons tout" sur les RS. Premiers contacts entre leurs i
 Comment des militant-e-s se sont laissé entraîner dans les pires dérives totalitaires, en quelques semaines, jusqu'à se retrouver 
 stupéfait de perdre leur temps à tenter d'analyser la "pensée" d'un "Lideur Maximo" dilettante entouré d'une petite cour de 4-5 velléitaires ? (que nous appellerons "l'officine", dans la suite de ce texte)
 
-Comment des militant-e-s de gauche, sincères, dévoué-e-s, et expérimenté-e-s, ont-ils pu ignorer les signaux d'alerte, les "redflags" qui se sont multipliés dès début août ?
+Comment des militant-e-s de gauche, sincères, dévoué-e-s, et expérimenté-e-s, ont-ils pu ignorer les signaux d'alerte, les "redflags" qui se sont multipliés dès fin juillet ?
 
 Et surtout, quelles leçons devrions-nous tirer de cette mésaventure dystopique ?
 
