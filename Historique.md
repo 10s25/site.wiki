@@ -118,7 +118,7 @@ Et puis, "l'officine" s'est acharnée contre tout-e-s les militant-e-s dévoué-
 Complètement déconnectée des travaux des Assemblées populaires locales, "l'officine" lança un appel pour la date du 10 octobre. Cet appel fut globalement un fiasco: trop proche de la manifestation du 2 octobre, il rassembla si peu de monde qu'aucune manifestation nationale ou d'ampleur significative à l'appel du mouvement "Bloquons tout" n'a été recensée en France le 10 octobre 2025.
 
 
-**Le communiqué de "l'officine" à propos de la date du 15/10 et de l'initiative de l'AG de Montpellier**
+**Le communiqué de "l'officine" à propos de la date du 15/11 et de l'initiative de l'AG de Montpellier**
 
 L'AG de Montpellier avait voté la proposition d'organiser des rencontres nationales, et même de créer une "coordination nationale" afin de mieux nous organiser ensemble. Une majorité rejeta le principe d'une "coordination nationale" ayant des pouvoirs décisionnaires, et adopta le principe de rencontres périodiques en visio. 
 
