@@ -1,7 +1,7 @@
 Bienvenue sur le wiki du site partagé du 10 septembre 2025
 
 
-<img src="https://indignonsnous.fr/global/img/logo-inbt.svg" alt="Logo Indignons-nous" width="200">
+<img src="https://indignonsnous.be/global/img/logo-inbt.svg" alt="Logo Indignons-nous" width="200">
 
 # site
 Sites Indignons-nous, deux versions :
