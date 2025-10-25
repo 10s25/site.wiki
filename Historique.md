@@ -122,7 +122,7 @@ Complètement déconnectée des travaux des Assemblées populaires locales, "l'o
 
 L'AG de Montpellier avait voté la proposition d'organiser des rencontres nationales, et même de créer une "coordination nationale" afin de mieux nous organiser ensemble. Une majorité rejeta le principe d'une "coordination nationale" ayant des pouvoirs décisionnaires, et adopta le principe de rencontres périodiques en visio. 
 
-Par ailleurs, une autre AG a proposé une nouvelle date d'actions nationales, le 15 octobre, et a communiqué sa proposition lors d'une de ces visio-conférences "Inter-AG".
+Par ailleurs, une autre AG a proposé une nouvelle date d'actions nationales, le 15 novembre, et a communiqué sa proposition lors d'une de ces visio-conférences "Inter-AG".
 C'en était trop pour "l'officine", qui fit un amalgame douteux entre ces deux propositions distinctes, etpublia et spamma massivement, à l'aide du "bot Telegram", un "communiqué" grotesque et mensonger intitulé "Tentative de récupération du mouvement", où "l'officine" tenta de faire passer l'idée réellement proposée pour une sorte "d'appel à l'insurrection" invitant à _"envoyer des jeunes en sous-nombre contre une police surarmée"_. 
 
 Une nouvelle vague d'exclusions s'ensuivit.
