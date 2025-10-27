@@ -9,6 +9,8 @@ _(Source : [IA DE X](https://x.com/i/grok/share/a9lyVJzGr9mg77jkhLke8PHFK))_
 
 Ce même 19 juillet 2025, un site web "Bloquons tout" est mis en ligne sur [mobilisation10septembre.blog](https://mobilisation10septembre.blog/)
 
+**20 juillet** 2025 : Article "[LA RENTRÉE DE LA RAGE 🏴: LE 10 SEPTEMBRE, PRÉPAREZ-VOUS AU CHAOS !](https://nantes.indymedia.org/posts/150442/%F0%9F%8F%B4-la-rentree-de-la-rage-%F0%9F%8F%B4-le-10-septembre-preparez-vous-au-chaos-%F0%9F%94%A5/)" sur Indymedia Nantes.
+
 **21 juillet** 2025 : des comptes X de droite relaient également cet appel.
 
 Création de groupes "Bloquons tout" sur les RS. Premiers contacts entre leurs initiateurs. 
