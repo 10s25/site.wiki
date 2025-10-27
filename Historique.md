@@ -95,7 +95,7 @@ Des cercles concentriques furent crées autour du "Lideur Maximo" pour veiller s
 
 Les dérives initiales de la modération avaient conduit à la discussion puis à l'adoption d'une "Charte de modération" qui ne fut presque jamais respectée. Un sujet du groupe "national" nommé "Historique transparent de la modération" est resté vide.
 
-Puis ce fut la mise en place d'un "bot Telegram" pour le moins problématique, non open-source, techniquement capable de collecter des informations privées sensibles, qui a conduit à l'éviction d'au moins 25% des arrivants. Ce bot a contribué à épuiser des modérateurs, qui passèrent plus de temps à expliquer comment franchir cet obstacle qu'à modérer. Une modératrice finit par rédiger un document d'aide, qui fut publié sur nos sites le 30 août 2025, mais qui ne pouvait suffire à résorber le problème d'accès, et ne résolvait évidemment pas le problème de l'absence de transparence sur le fonctionnement de ce "bot", son code source, son paramétrage, son hébergement, et son usage.
+Puis ce fut la mise en place d'un "bot Telegram" pour le moins problématique, au code source et aux paramétrages non communiqués, techniquement capable de collecter des informations privées sensibles, qui a conduit à l'éviction d'au moins 25% des arrivants. Ce bot a contribué à épuiser des modérateurs, qui passèrent plus de temps à expliquer comment franchir cet obstacle qu'à modérer. Une modératrice finit par rédiger un document d'aide, qui fut publié sur nos sites le 30 août 2025, mais qui ne pouvait suffire à résorber le problème d'accès, et ne résolvait évidemment pas le problème de l'absence de transparence sur le fonctionnement de ce "bot", son code source, son paramétrage, son hébergement, et son usage.
 
 
 **Crescendo**
