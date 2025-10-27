@@ -27,7 +27,7 @@ Création de groupes "Bloquons tout" sur les RS. Premiers contacts entre leurs i
 
 </details>
 
-**28 juillet** 2025 : mise en ligne du nouveau **site** "Indignons-nous - Bloquons tout", sur le nom de domaine (détourné depuis) indignonsnous.fr, par Minga.
+**28 juillet** 2025 : mise en ligne (par Minga) du nouveau **site** "Indignons-nous - Bloquons tout", sur le nom de domaine (détourné depuis) indignonsnous.fr
 
 **30 juillet** 2025 : [premier commit ici](https://github.com/10s25/site/commit/a1aa3b5b3138e764f34150a143973510adce8e0a).
 
