@@ -55,7 +55,7 @@ Création de groupes "Bloquons tout" sur les RS. Premiers contacts entre leurs i
 
 **10 octobre 2025** : _"Aucune manifestation nationale ou d'ampleur significative à l'appel du mouvement "Bloquons tout" n'a été recensée en France le 10 octobre 2025."_ (Source : [Grok](https://x.com/i/grok/share/hAjzi5XlOoa6nmwZgxbWMsiSJ)). 250 manifestants à Grenoble, des banderoles sur le périphérique à Nantes, ... la mobilisation s'est essoufflée. 
 
-**18 novembre 2025** : **détournement** de "indignonsnous.fr", avec la complicité du propriétaire de ce nom de domaine, qui l'a remplacé par un site de communication "officielle" d'une "organisation" opaque et ultra-groupusculaire constituée par le propriétaire de la plupart des groupes Telegram du mouvement et tout au plus 4-5 complices (suppression de la carte, des annonces d'actions, des pages gérées par les groupes locaux et thématiques, des revendications, des doléances, des vidéos, ...). Fort heureusement, notre concept de [manif numérique](https://10s25.fr/global/sites.html) nous avait permis de ne pas mettre tous nos œufs dans le même panier, et tous les autres sites _officiels_ originels ont ainsi été sauvés.
+**18 octobre 2025** : **détournement** de "indignonsnous.fr", avec la complicité du propriétaire de ce nom de domaine, qui l'a remplacé par un site de communication "officielle" d'une "organisation" opaque et ultra-groupusculaire constituée par le propriétaire de la plupart des groupes Telegram du mouvement et tout au plus 4-5 complices (suppression de la carte, des annonces d'actions, des pages gérées par les groupes locaux et thématiques, des revendications, des doléances, des vidéos, ...). Fort heureusement, notre concept de [manif numérique](https://10s25.fr/global/sites.html) nous avait permis de ne pas mettre tous nos œufs dans le même panier, et tous les autres sites _officiels_ originels ont ainsi été sauvés.
 
 <details>
 
@@ -139,7 +139,7 @@ Une nouvelle vague d'exclusions s'ensuivit.
 
 **L'officialisation de la tentative de prise de pouvoir par "l'officine"**
 
-Dans la nuit du 18 au 19 novembre 2025, "l'officine" détourna le site "indignonsnous.fr", avec la complicité active de son propriétaire, le remplaça par un site de "communication" verticale sans la carte des actions annoncées, ni les pages gérées par les groupes locaux et thématiques, ni les revendications, ni les doléances collectées, ...), et diffusa largement un communiqué diffamatoire et mensonger encore plus grotesque que le précédent. 
+Dans la nuit du 18 au 19 octobre 2025, "l'officine" détourna le site "indignonsnous.fr", avec la complicité active de son propriétaire, le remplaça par un site de "communication" verticale sans la carte des actions annoncées, ni les pages gérées par les groupes locaux et thématiques, ni les revendications, ni les doléances collectées, ...), et diffusa largement un communiqué diffamatoire et mensonger encore plus grotesque que le précédent. 
 
 Le prétexte invoqué fut une accusation **mensongère** extrêmement facile à démentir avec [l'historique des changements](https://github.com/10s25/site/activity) ou la "[Wayback Machine](https://web.archive.org/web/20251016213513/https://indignonsnous.fr/)", d'avoir changé la page d'accueil pour y mettre "le communiqué écrit par Untel". Or, cette page n'avait pas été changée !
 
@@ -239,7 +239,7 @@ Et quant aux despotes insignifiants de "l'officine", on leur dédicace ce chant 
 
 </details>
 
-**21 novembre 2025** : mise en ligne des **revendications** recensées par les Assemblées populaires du mouvement, avec un système de vote très simple et sans inscription.
+**21 octobre 2025** : mise en ligne des **revendications** recensées par les Assemblées populaires du mouvement, avec un système de vote très simple et sans inscription.
 
 <details>
 
